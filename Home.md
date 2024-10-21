@@ -27,4 +27,17 @@ paragrafo
   + 3.1
 
 
+### listas numeradas
 
+1. item 1
+2. item 2
+1. 4
+    1. sub3
+          1. subsub 3
+
+## realce
+
+* itálico: *teste* e tambem _teste_
+* negrito: **teste** e tambem __teste__
+* riscado: ~~teste~~
+* codigo: ``teste``
