@@ -8,7 +8,7 @@
 
 ***Docente***
 - Nome: AAAA
-- *Email*: AAAA@ualg.pt
+- *Email*: [AAAA@ualg.pt](mailto:AAAA@ualg.pt)
 
 ***Objetivos***
 
@@ -25,7 +25,7 @@ Esta disciplina pretende introduzir os conceitos e tecnologias essenciais respei
 
 ***Docente***
 - Nome: BBBB
-- *Email*: BBBB@ualg.pt
+- *Email*: [BBBB@ualg.pt](mailto:BBBB@ualg.pt)
 
 ***Objetivos***
 
@@ -51,7 +51,7 @@ int main() {
 
 ***Docente***
   * Nome: CCCC
-  * "E-mail": CCCC@ualg.pt
+  * "E-mail": [CCCC@ualg.pt](mailto:CCCC@ualg.pt)
 
 ***Objectivos***
 
