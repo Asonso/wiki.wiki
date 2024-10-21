@@ -41,3 +41,36 @@ paragrafo
 * negrito: **teste** e tambem __teste__
 * riscado: ~~teste~~
 * codigo: ``teste``
+
+link [teste](https://www.youtube.com/watch?v=tvO-LTGIrXo&ab_channel=Njinx)
+link pagina [pagina2](pagina2)
+
+outra maneira é referencias:
+
+[Google][Google site]
+
+[Google site]: https://google.com
+
+
+[Voltar ao inicio](#Título-de-nível-2)
+
+Link: [texto](https://static.miraheze.org/battlecatswiki/a/af/305_3.png)
+
+Imagem: ![texto](https://static.miraheze.org/battlecatswiki/a/af/305_3.png)
+
+## Codigo
+
+`print("ola")`
+
+
+```python
+if  __name__== '__main__'
+    print("yamaam")
+````
+
+## Citações
+
+> me
+
+> teste
+
